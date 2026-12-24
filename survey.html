@@ -1,0 +1,280 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>FRAM beta: traction questionnaire</title>
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="assets/brand/favicon-32.png" sizes="32x32" type="image/png">
+<link rel="apple-touch-icon" href="assets/brand/apple-touch-icon.png">
+<link rel="stylesheet" href="css/site.css">
+<script src="js/config.js" defer></script>
+<script src="js/quality.js" defer></script>
+<script src="js/forms.js" defer></script>
+</head>
+<body>
+<header class="nav">
+  <div class="wrap nav-row">
+    <a class="brand" href="index.html" aria-label="FRAM home"><svg class="logo" viewBox="0 0 192 52" aria-hidden="true" focusable="false"><g fill="none" stroke="currentColor" stroke-width="7.5" stroke-linecap="round" stroke-linejoin="round"><path d="M6 46 V10 a4 4 0 0 1 4 -4 H28 M6 24 H24"/><path d="M40 46 V6 H54 a9.5 9.5 0 0 1 0 19 H40 M52 25 L62 46"/><path d="M72 46 L86 6 L100 46 M77 33 H95"/><path d="M112 46 V6 L127 30 L142 6 V46"/></g><path d="M167 30 V42 a4 4 0 0 1 -4 4 H152" fill="none" stroke="#1f6feb" stroke-width="7.5" stroke-linecap="round" stroke-linejoin="round"/><path d="M175 34.5L187 29.5V46.5L175 41.5Z" fill="#1f6feb" stroke="#1f6feb" stroke-width="3" stroke-linejoin="round"/></svg> <span class="badge">beta</span></a>
+  </div>
+</header>
+<main class="page">
+  <div class="wrap narrow">
+    <h1>How is FRAM working for you?</h1>
+    <p>About 5 minutes. Send it and we email you a code for <b>1 more project</b>, once you have planned at
+      least one video with FRAM. Honest answers help most, “not useful” included.</p>
+    <p class="fine" id="survey-id-line"></p>
+    <form class="fram-form" id="traction-form" data-form="traction">
+      <input type="hidden" name="id" id="beta-id">
+      <p class="fine form-note">Your answers go to the FRAM team's Google Sheet; see the
+        <a href="privacy.html">privacy page</a>.</p>
+      <div class="hp" aria-hidden="true"><label>Leave this empty <input type="text" name="website" tabindex="-1" autocomplete="off"></label></div>
+      <fieldset class="q" data-required="1"><legend>How would you feel if you could no longer use FRAM?</legend>
+        <div class="choices">
+          <label><input type="radio" name="How would you feel if you could no longer use FRAM?" value="Very disappointed" required> Very disappointed</label>
+          <label><input type="radio" name="How would you feel if you could no longer use FRAM?" value="Somewhat disappointed" required> Somewhat disappointed</label>
+          <label><input type="radio" name="How would you feel if you could no longer use FRAM?" value="Not disappointed (it isn&#x27;t really that useful)" required> Not disappointed (it isn&#x27;t really that useful)</label>
+          <label><input type="radio" name="How would you feel if you could no longer use FRAM?" value="N/A – I no longer use FRAM" required> N/A – I no longer use FRAM</label>
+        </div>
+      </fieldset>
+      <div class="q"><label for="traction-q2">What type of people do you think would most benefit from FRAM?</label>
+        <textarea id="traction-q2" name="What type of people do you think would most benefit from FRAM?" rows="3" maxlength="2000" data-check="long" required></textarea>
+        <span class="q-err" role="alert"></span>
+      </div>
+      <div class="q"><label for="traction-q3">What is the main benefit you receive from FRAM?</label>
+        <textarea id="traction-q3" name="What is the main benefit you receive from FRAM?" rows="3" maxlength="2000" data-check="long" required></textarea>
+        <span class="q-err" role="alert"></span>
+      </div>
+      <div class="q"><label for="traction-q4">How can we improve FRAM for you?</label>
+        <textarea id="traction-q4" name="How can we improve FRAM for you?" rows="3" maxlength="2000" data-check="long" required></textarea>
+        <span class="q-err" role="alert"></span>
+      </div>
+      <div class="q"><label for="traction-q5">What would you use instead if FRAM were no longer available? <span class="opt">optional</span></label>
+        <textarea id="traction-q5" name="What would you use instead if FRAM were no longer available?" rows="3" maxlength="2000" data-check="long"></textarea>
+        <span class="q-err" role="alert"></span>
+      </div>
+      <h3 class="q-head">Your projects and traction</h3>
+      <fieldset class="q" data-required="1"><legend>How many videos have you planned with FRAM?</legend>
+        <div class="choices">
+          <label><input type="radio" name="How many videos have you planned with FRAM?" value="0" required> 0</label>
+          <label><input type="radio" name="How many videos have you planned with FRAM?" value="1" required> 1</label>
+          <label><input type="radio" name="How many videos have you planned with FRAM?" value="2" required> 2</label>
+          <label><input type="radio" name="How many videos have you planned with FRAM?" value="3 or more" required> 3 or more</label>
+        </div>
+      </fieldset>
+      <fieldset class="q" data-required="1"><legend>Did you film from FRAM&#x27;s animatic or shoot book?</legend>
+        <div class="choices">
+          <label><input type="radio" name="Did you film from FRAM&#x27;s animatic or shoot book?" value="Yes" required> Yes</label>
+          <label><input type="radio" name="Did you film from FRAM&#x27;s animatic or shoot book?" value="Partly" required> Partly</label>
+          <label><input type="radio" name="Did you film from FRAM&#x27;s animatic or shoot book?" value="No" required> No</label>
+        </div>
+      </fieldset>
+      <fieldset class="q" data-required="1"><legend>Did you publish a video you planned with FRAM?</legend>
+        <div class="choices">
+          <label><input type="radio" name="Did you publish a video you planned with FRAM?" value="Yes" required> Yes</label>
+          <label><input type="radio" name="Did you publish a video you planned with FRAM?" value="Not yet" required> Not yet</label>
+          <label><input type="radio" name="Did you publish a video you planned with FRAM?" value="No" required> No</label>
+        </div>
+      </fieldset>
+      <div class="q" data-show-if="Did you publish a video you planned with FRAM?=Yes" hidden><label for="traction-q9">Link to the published video (optional) <span class="opt">optional</span></label>
+        <input id="traction-q9" type="url" name="Link to the published video (optional)" maxlength="300" data-check="url" placeholder="https://">
+        <span class="q-err" role="alert"></span>
+      </div>
+      <div class="q" data-show-if="Did you publish a video you planned with FRAM?=Yes" hidden><label for="traction-q10">Views in its first 7 days (optional) <span class="opt">optional</span></label><span class="q-help" id="traction-q10-h">Your best guess is fine.</span>
+        <input id="traction-q10" type="number" name="Views in its first 7 days (optional)" maxlength="300" data-check="number" inputmode="decimal" min="0" step="any" aria-describedby="traction-q10-h">
+        <span class="q-err" role="alert"></span>
+      </div>
+      <fieldset class="q" data-show-if="Did you publish a video you planned with FRAM?=Yes" hidden><legend>Compared with your usual videos, it did <span class="opt">optional</span></legend>
+        <div class="choices">
+          <label><input type="radio" name="Compared with your usual videos, it did" value="Better"> Better</label>
+          <label><input type="radio" name="Compared with your usual videos, it did" value="About the same"> About the same</label>
+          <label><input type="radio" name="Compared with your usual videos, it did" value="Worse"> Worse</label>
+          <label><input type="radio" name="Compared with your usual videos, it did" value="Too early to tell"> Too early to tell</label>
+        </div>
+      </fieldset>
+      <div class="q"><label for="traction-q12">Subscribers or followers you have now (optional) <span class="opt">optional</span></label>
+        <input id="traction-q12" type="number" name="Subscribers or followers you have now (optional)" maxlength="300" data-check="number" inputmode="decimal" min="0" step="any">
+        <span class="q-err" role="alert"></span>
+      </div>
+      <fieldset class="q" data-required="1"><legend>Did you give FRAM videos to learn your style?</legend>
+        <div class="choices">
+          <label><input type="radio" name="Did you give FRAM videos to learn your style?" value="My own videos" required> My own videos</label>
+          <label><input type="radio" name="Did you give FRAM videos to learn your style?" value="Videos I admire" required> Videos I admire</label>
+          <label><input type="radio" name="Did you give FRAM videos to learn your style?" value="Both" required> Both</label>
+          <label><input type="radio" name="Did you give FRAM videos to learn your style?" value="No" required> No</label>
+        </div>
+      </fieldset>
+      <h3 class="q-head">How true is this for you?</h3>
+      <fieldset class="q" data-required="1"><legend>On location I knew what to film for every line.</legend>
+        <div class="scale"><span>Strongly disagree</span>
+          <label><input type="radio" name="On location I knew what to film for every line." value="1" required> 1</label>
+          <label><input type="radio" name="On location I knew what to film for every line." value="2" required> 2</label>
+          <label><input type="radio" name="On location I knew what to film for every line." value="3" required> 3</label>
+          <label><input type="radio" name="On location I knew what to film for every line." value="4" required> 4</label>
+          <label><input type="radio" name="On location I knew what to film for every line." value="5" required> 5</label>
+        <span>Strongly agree</span></div>
+      </fieldset>
+      <fieldset class="q" data-required="1"><legend>I came home with all the footage I needed.</legend>
+        <div class="scale"><span>Strongly disagree</span>
+          <label><input type="radio" name="I came home with all the footage I needed." value="1" required> 1</label>
+          <label><input type="radio" name="I came home with all the footage I needed." value="2" required> 2</label>
+          <label><input type="radio" name="I came home with all the footage I needed." value="3" required> 3</label>
+          <label><input type="radio" name="I came home with all the footage I needed." value="4" required> 4</label>
+          <label><input type="radio" name="I came home with all the footage I needed." value="5" required> 5</label>
+        <span>Strongly agree</span></div>
+      </fieldset>
+      <fieldset class="q" data-required="1"><legend>I understand better why a shot or cut works.</legend>
+        <div class="scale"><span>Strongly disagree</span>
+          <label><input type="radio" name="I understand better why a shot or cut works." value="1" required> 1</label>
+          <label><input type="radio" name="I understand better why a shot or cut works." value="2" required> 2</label>
+          <label><input type="radio" name="I understand better why a shot or cut works." value="3" required> 3</label>
+          <label><input type="radio" name="I understand better why a shot or cut works." value="4" required> 4</label>
+          <label><input type="radio" name="I understand better why a shot or cut works." value="5" required> 5</label>
+        <span>Strongly agree</span></div>
+      </fieldset>
+      <fieldset class="q" data-required="1"><legend>FRAM&#x27;s plan felt like my style, not a template.</legend>
+        <div class="scale"><span>Strongly disagree</span>
+          <label><input type="radio" name="FRAM&#x27;s plan felt like my style, not a template." value="1" required> 1</label>
+          <label><input type="radio" name="FRAM&#x27;s plan felt like my style, not a template." value="2" required> 2</label>
+          <label><input type="radio" name="FRAM&#x27;s plan felt like my style, not a template." value="3" required> 3</label>
+          <label><input type="radio" name="FRAM&#x27;s plan felt like my style, not a template." value="4" required> 4</label>
+          <label><input type="radio" name="FRAM&#x27;s plan felt like my style, not a template." value="5" required> 5</label>
+        <span>Strongly agree</span></div>
+      </fieldset>
+      <fieldset class="q" data-required="1"><legend>My words stayed mine.</legend>
+        <div class="scale"><span>Strongly disagree</span>
+          <label><input type="radio" name="My words stayed mine." value="1" required> 1</label>
+          <label><input type="radio" name="My words stayed mine." value="2" required> 2</label>
+          <label><input type="radio" name="My words stayed mine." value="3" required> 3</label>
+          <label><input type="radio" name="My words stayed mine." value="4" required> 4</label>
+          <label><input type="radio" name="My words stayed mine." value="5" required> 5</label>
+        <span>Strongly agree</span></div>
+      </fieldset>
+      <h3 class="q-head">How useful was each part?</h3>
+      <fieldset class="q" data-required="1"><legend>How useful was the animatic (the video FRAM makes)?</legend>
+        <div class="scale"><span>Not useful</span>
+          <label><input type="radio" name="How useful was the animatic (the video FRAM makes)?" value="1" required> 1</label>
+          <label><input type="radio" name="How useful was the animatic (the video FRAM makes)?" value="2" required> 2</label>
+          <label><input type="radio" name="How useful was the animatic (the video FRAM makes)?" value="3" required> 3</label>
+          <label><input type="radio" name="How useful was the animatic (the video FRAM makes)?" value="4" required> 4</label>
+          <label><input type="radio" name="How useful was the animatic (the video FRAM makes)?" value="5" required> 5</label>
+        <span>Very useful</span></div>
+      </fieldset>
+      <fieldset class="q" data-required="1"><legend>How useful was the shoot book?</legend>
+        <div class="scale"><span>Not useful</span>
+          <label><input type="radio" name="How useful was the shoot book?" value="1" required> 1</label>
+          <label><input type="radio" name="How useful was the shoot book?" value="2" required> 2</label>
+          <label><input type="radio" name="How useful was the shoot book?" value="3" required> 3</label>
+          <label><input type="radio" name="How useful was the shoot book?" value="4" required> 4</label>
+          <label><input type="radio" name="How useful was the shoot book?" value="5" required> 5</label>
+        <span>Very useful</span></div>
+      </fieldset>
+      <fieldset class="q" data-required="1"><legend>How useful was the &quot;why&quot; behind each shot?</legend>
+        <div class="scale"><span>Not useful</span>
+          <label><input type="radio" name="How useful was the &quot;why&quot; behind each shot?" value="1" required> 1</label>
+          <label><input type="radio" name="How useful was the &quot;why&quot; behind each shot?" value="2" required> 2</label>
+          <label><input type="radio" name="How useful was the &quot;why&quot; behind each shot?" value="3" required> 3</label>
+          <label><input type="radio" name="How useful was the &quot;why&quot; behind each shot?" value="4" required> 4</label>
+          <label><input type="radio" name="How useful was the &quot;why&quot; behind each shot?" value="5" required> 5</label>
+        <span>Very useful</span></div>
+      </fieldset>
+      <fieldset class="q" data-required="1"><legend>How useful was the chat that knows the shot on screen?</legend>
+        <div class="scale"><span>Not useful</span>
+          <label><input type="radio" name="How useful was the chat that knows the shot on screen?" value="1" required> 1</label>
+          <label><input type="radio" name="How useful was the chat that knows the shot on screen?" value="2" required> 2</label>
+          <label><input type="radio" name="How useful was the chat that knows the shot on screen?" value="3" required> 3</label>
+          <label><input type="radio" name="How useful was the chat that knows the shot on screen?" value="4" required> 4</label>
+          <label><input type="radio" name="How useful was the chat that knows the shot on screen?" value="5" required> 5</label>
+        <span>Very useful</span></div>
+      </fieldset>
+      <fieldset class="q" data-required="1"><legend>How useful were the quick shot changes (framing, length, new picture)?</legend>
+        <div class="scale"><span>Not useful</span>
+          <label><input type="radio" name="How useful were the quick shot changes (framing, length, new picture)?" value="1" required> 1</label>
+          <label><input type="radio" name="How useful were the quick shot changes (framing, length, new picture)?" value="2" required> 2</label>
+          <label><input type="radio" name="How useful were the quick shot changes (framing, length, new picture)?" value="3" required> 3</label>
+          <label><input type="radio" name="How useful were the quick shot changes (framing, length, new picture)?" value="4" required> 4</label>
+          <label><input type="radio" name="How useful were the quick shot changes (framing, length, new picture)?" value="5" required> 5</label>
+        <span>Very useful</span></div>
+      </fieldset>
+      <fieldset class="q" data-required="1"><legend>How useful was learning from videos (FRAM measuring a video&#x27;s style)?</legend>
+        <div class="scale"><span>Not useful</span>
+          <label><input type="radio" name="How useful was learning from videos (FRAM measuring a video&#x27;s style)?" value="1" required> 1</label>
+          <label><input type="radio" name="How useful was learning from videos (FRAM measuring a video&#x27;s style)?" value="2" required> 2</label>
+          <label><input type="radio" name="How useful was learning from videos (FRAM measuring a video&#x27;s style)?" value="3" required> 3</label>
+          <label><input type="radio" name="How useful was learning from videos (FRAM measuring a video&#x27;s style)?" value="4" required> 4</label>
+          <label><input type="radio" name="How useful was learning from videos (FRAM measuring a video&#x27;s style)?" value="5" required> 5</label>
+        <span>Very useful</span></div>
+      </fieldset>
+      <h3 class="q-head">Setting up and time</h3>
+      <fieldset class="q" data-required="1"><legend>How hard was it to set FRAM up?</legend>
+        <div class="scale"><span>Very easy</span>
+          <label><input type="radio" name="How hard was it to set FRAM up?" value="1" required> 1</label>
+          <label><input type="radio" name="How hard was it to set FRAM up?" value="2" required> 2</label>
+          <label><input type="radio" name="How hard was it to set FRAM up?" value="3" required> 3</label>
+          <label><input type="radio" name="How hard was it to set FRAM up?" value="4" required> 4</label>
+          <label><input type="radio" name="How hard was it to set FRAM up?" value="5" required> 5</label>
+        <span>Very hard</span></div>
+      </fieldset>
+      <div class="q"><label for="traction-q26">What nearly made you stop using FRAM? <span class="opt">optional</span></label>
+        <textarea id="traction-q26" name="What nearly made you stop using FRAM?" rows="3" maxlength="2000" data-check="long"></textarea>
+        <span class="q-err" role="alert"></span>
+      </div>
+      <div class="q"><label for="traction-q27">Script to published video: how long did it take with FRAM? <span class="opt">optional</span></label><span class="q-help" id="traction-q27-h">e.g. 2 days</span>
+        <input id="traction-q27" type="text" name="Script to published video: how long did it take with FRAM?" maxlength="300" data-check="short" aria-describedby="traction-q27-h">
+        <span class="q-err" role="alert"></span>
+      </div>
+      <div class="q"><label for="traction-q28">And how long did it usually take before FRAM? <span class="opt">optional</span></label>
+        <input id="traction-q28" type="text" name="And how long did it usually take before FRAM?" maxlength="300" data-check="short">
+        <span class="q-err" role="alert"></span>
+      </div>
+      <h3 class="q-head">Price (optional)</h3>
+      <div class="q"><label for="traction-q29">Your currency <span class="opt">optional</span></label><span class="q-help" id="traction-q29-h">e.g. USD, INR, EUR</span>
+        <input id="traction-q29" type="text" name="Your currency" maxlength="300" data-check="short" aria-describedby="traction-q29-h">
+        <span class="q-err" role="alert"></span>
+      </div>
+      <div class="q"><label for="traction-q30">At what monthly price would FRAM be so cheap that you&#x27;d doubt its quality? <span class="opt">optional</span></label>
+        <input id="traction-q30" type="number" name="At what monthly price would FRAM be so cheap that you&#x27;d doubt its quality?" maxlength="300" data-check="number" inputmode="decimal" min="0" step="any">
+        <span class="q-err" role="alert"></span>
+      </div>
+      <div class="q"><label for="traction-q31">At what monthly price would FRAM be a bargain? <span class="opt">optional</span></label>
+        <input id="traction-q31" type="number" name="At what monthly price would FRAM be a bargain?" maxlength="300" data-check="number" inputmode="decimal" min="0" step="any">
+        <span class="q-err" role="alert"></span>
+      </div>
+      <div class="q"><label for="traction-q32">At what monthly price would FRAM start to feel expensive? <span class="opt">optional</span></label>
+        <input id="traction-q32" type="number" name="At what monthly price would FRAM start to feel expensive?" maxlength="300" data-check="number" inputmode="decimal" min="0" step="any">
+        <span class="q-err" role="alert"></span>
+      </div>
+      <div class="q"><label for="traction-q33">At what monthly price would FRAM be too expensive to consider? <span class="opt">optional</span></label>
+        <input id="traction-q33" type="number" name="At what monthly price would FRAM be too expensive to consider?" maxlength="300" data-check="number" inputmode="decimal" min="0" step="any">
+        <span class="q-err" role="alert"></span>
+      </div>
+      <fieldset class="q" data-required="1"><legend>Can we contact you for a 15-minute call?</legend>
+        <div class="choices">
+          <label><input type="radio" name="Can we contact you for a 15-minute call?" value="Yes" required> Yes</label>
+          <label><input type="radio" name="Can we contact you for a 15-minute call?" value="No" required> No</label>
+        </div>
+      </fieldset>
+      <div class="form-actions"><button class="btn" type="submit" disabled>Send</button>
+        <span class="fine send-hint">Answer every question with a real answer to send.</span></div>
+      <p class="form-msg" role="status" hidden></p>
+    </form>
+  </div>
+</main>
+<footer class="foot">
+  <div class="wrap foot-row">
+    <span>© 2026 FRAM</span>
+    <span class="foot-links"> <a href="privacy.html">Privacy</a> <a href="terms.html">Terms</a> <a href="licenses.html">Licences</a></span>
+  </div>
+</footer>
+<script>
+(function () {
+  var id = (new URLSearchParams(location.search).get("id") || "").toUpperCase();
+  var ok = /^B-\d{3,4}$/.test(id);
+  document.getElementById("beta-id").value = ok ? id : "";
+  document.getElementById("survey-id-line").textContent = ok ? "Your beta ID: " + id + "."
+    : "This link has no beta ID. Please open the questionnaire from the link in your FRAM email.";
+})();
+</script>
+</body>
+</html>

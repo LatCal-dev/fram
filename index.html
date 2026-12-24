@@ -1,0 +1,358 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>FRAM: you wrote the script, FRAM shows how to film it</title>
+<meta name="description" content="You wrote the script. FRAM shows how to film it: a sample video and a shoot book for your script. Free beta.">
+<meta property="og:title" content="FRAM: you wrote the script, FRAM shows how to film it">
+<meta property="og:description" content="From great script to great video. A sample video and a shoot book for your script. Free beta.">
+<meta property="og:image" content="https://latcal-dev.github.io/fram/assets/og.jpg">
+<meta property="og:url" content="https://latcal-dev.github.io/fram/">
+<meta property="og:type" content="website">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#ffffff">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="assets/brand/favicon-32.png" sizes="32x32" type="image/png">
+<link rel="apple-touch-icon" href="assets/brand/apple-touch-icon.png">
+<link rel="stylesheet" href="css/site.css">
+<script src="js/config.js" defer></script>
+<script src="js/site.js" defer></script>
+<script src="js/quality.js" defer></script>
+<script src="js/forms.js" defer></script>
+<script src="js/scrub.js" defer></script>
+<script src="js/dissect.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="nav">
+  <div class="wrap nav-row">
+    <a class="brand" href="#top" aria-label="FRAM home"><svg class="logo" viewBox="0 0 192 52" aria-hidden="true" focusable="false"><g fill="none" stroke="currentColor" stroke-width="7.5" stroke-linecap="round" stroke-linejoin="round"><path d="M6 46 V10 a4 4 0 0 1 4 -4 H28 M6 24 H24"/><path d="M40 46 V6 H54 a9.5 9.5 0 0 1 0 19 H40 M52 25 L62 46"/><path d="M72 46 L86 6 L100 46 M77 33 H95"/><path d="M112 46 V6 L127 30 L142 6 V46"/></g><path d="M167 30 V42 a4 4 0 0 1 -4 4 H152" fill="none" stroke="#1f6feb" stroke-width="7.5" stroke-linecap="round" stroke-linejoin="round"/><path d="M175 34.5L187 29.5V46.5L175 41.5Z" fill="#1f6feb" stroke="#1f6feb" stroke-width="3" stroke-linejoin="round"/></svg> <span class="badge">beta</span></a>
+    <nav aria-label="Sections">
+      <a href="#demo">Demo</a>
+      <a href="#how">How it works</a>
+      <a href="#style">Your style</a>
+      <a class="btn btn-small" href="#apply">Get the beta</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+<section class="hero" id="top">
+  <div class="wrap hero-copy">
+    <h1>You wrote the script.<br><span class="accent">FRAM shows how to film it.</span></h1>
+    <p class="tagline">From great script to great video.</p>
+    <p class="lead">FRAM is an AI assistant director for new content creators. It turns your script into a
+      sample video and a shoot book, in a style it learns from videos you like.</p>
+    <div class="cta-row">
+      <a class="btn" href="#apply">Get the free beta</a>
+      <a class="btn btn-ghost" href="#demo">Try the demo</a>
+    </div>
+  </div>
+</section>
+
+<section class="tight" id="demo">
+  <div class="wrap">
+    <h2>Pause anywhere. Ask why.</h2>
+    <p class="section-lead">Real FRAM output. Pick a video, drag the playhead, then ask.</p>
+    <div class="switch" id="scrub-format" role="group" aria-label="Format">
+      <button data-format="shorts">Shorts · 9:16</button>
+      <button data-format="youtube" data-src="assets/demo/market-169.json" data-video="assets/video/youtube-169.mp4"
+              data-poster="assets/video/youtube-169.jpg" data-aspect="16:9"
+              data-caption="YouTube sample script “The market that refused to close” · 967 words · 5 min 18 s · 86 shots">YouTube · 16:9</button>
+    </div>
+    <div class="switch switch-small" id="scrub-style" role="group" aria-label="Storytelling style" data-for="shorts">
+      <button data-src="assets/demo/sugar-916.json" data-video="assets/video/shorts-916.mp4"
+              data-poster="assets/video/shorts-916.jpg" data-aspect="9:16"
+              data-caption="Shorts sample script “Thirty days without sugar” · 178 words · 61 s · storytelling style 1: 34 shots, a new shot every 1.7 s">Storytelling style 1</button>
+      <button data-src="assets/demo/sugar-warm-916.json" data-video="assets/video/shorts-warm-916.mp4"
+              data-poster="assets/video/shorts-warm-916.jpg" data-aspect="9:16"
+              data-caption="The same script and voice · storytelling style 2: 17 shots, a new shot every 3.4 s">Storytelling style 2</button>
+    </div>
+    <div class="scrub" id="scrub">
+      <div class="scrub-player">
+        <video id="scrub-video" playsinline preload="metadata"></video>
+        <div class="scrub-controls">
+          <button class="icon" id="scrub-play" aria-label="Play">▶</button>
+          <span class="tc" id="scrub-tc">0:00</span>
+        </div>
+      </div>
+      <div class="scrub-chat" aria-live="polite">
+        <div class="chip" id="scrub-chip">0:00 · opening card</div>
+        <div class="shot-card" id="scrub-card">
+          <h3 id="scrub-title">Drag the playhead below</h3>
+          <p class="words" id="scrub-words"></p>
+          <div id="scrub-answer" class="answer"></div>
+        </div>
+        <div class="asks" id="scrub-asks" role="group" aria-label="Questions">
+          <button data-ask="why">Why this shot?</button>
+          <button data-ask="term">What does it mean?</button>
+          <button data-ask="how">How do I film it?</button>
+        </div>
+      </div>
+      <div class="scrub-timeline" id="scrub-timeline" role="slider" tabindex="0" aria-label="Playhead"
+           aria-valuemin="0" aria-valuemax="100" aria-valuenow="0">
+        <div class="lane lane-beats" id="scrub-beats"></div>
+        <div class="lane lane-shots" id="scrub-shots"></div>
+        <div class="playhead" id="scrub-playhead"></div>
+      </div>
+      <p class="fine" id="scrub-caption"></p>
+    </div>
+  </div>
+</section>
+
+<section class="band" id="how">
+  <div class="wrap">
+    <h2>How it works</h2>
+    <ol class="flow">
+      <li class="flow-step">
+        <span class="flow-n">1</span>
+        <h3>Write your script</h3>
+        <p>Fill in FRAM’s template with your full script. Every word stays yours.</p>
+      </li>
+      <li class="flow-arrow" aria-hidden="true">→</li>
+      <li class="flow-step">
+        <span class="flow-n">2</span>
+        <h3>FRAM directs</h3>
+        <p>It plans every shot and makes a sample video and a shoot book, with the reason for each
+          choice.</p>
+      </li>
+      <li class="flow-arrow" aria-hidden="true">→</li>
+      <li class="flow-step">
+        <span class="flow-n">3</span>
+        <h3>You film</h3>
+        <p>Shoot along with the sample video on your phone, with the shoot book in your pocket.</p>
+      </li>
+    </ol>
+  </div>
+</section>
+
+<section class="band" id="style">
+  <div class="wrap">
+    <h2>FRAM learns <em>your</em> style</h2>
+    <ol class="learn" aria-label="What FRAM learns from">
+      <li>Your videos</li><li class="op" aria-hidden="true">+</li>
+      <li>Videos you admire</li><li class="op" aria-hidden="true">+</li>
+      <li>What you tell it</li><li class="op" aria-hidden="true">→</li>
+      <li class="you">Your style</li>
+    </ol>
+    <p class="section-lead">Paste a video you admire. FRAM breaks it down shot by shot and explains each one.</p>
+    <div class="scrub wide" id="ref" data-src="assets/demo/dissect.json" data-video="assets/ref/shio-koji.mp4"
+         data-poster="assets/ref/shio-koji.jpg" hidden>
+      <div class="scrub-player">
+        <video id="ref-video" playsinline preload="metadata"></video>
+        <div class="scrub-controls">
+          <button class="icon" id="ref-play" aria-label="Play">▶</button>
+          <span class="tc" id="ref-tc">0:00</span>
+        </div>
+      </div>
+      <div class="scrub-chat" aria-live="polite">
+        <div class="chip" id="ref-chip">0:00</div>
+        <div class="shot-card" id="ref-card">
+          <h3 id="ref-title">Drag the playhead below</h3>
+          <p class="words" id="ref-words" hidden></p>
+          <div id="ref-answer" class="answer"></div>
+        </div>
+        <div class="asks" id="ref-asks" role="group" aria-label="Questions">
+          <button data-ask="what">What is it doing?</button>
+          <button data-ask="term">What does it mean?</button>
+          <button data-ask="learn">What does FRAM learn?</button>
+        </div>
+      </div>
+      <div class="scrub-timeline" id="ref-timeline" role="slider" tabindex="0" aria-label="Playhead"
+           aria-valuemin="0" aria-valuemax="100" aria-valuenow="0">
+        <div class="lane lane-beats" id="ref-beats"></div>
+        <div class="lane lane-shots" id="ref-shots"></div>
+        <div class="playhead" id="ref-playhead"></div>
+      </div>
+      <p class="fine" id="ref-caption"></p>
+    </div>
+    <div class="learned" id="ref-learned" hidden>
+      <h3>Your style, before → after</h3>
+      <ul class="diff" id="ref-diff"></ul>
+      <p class="fine">Click a line to light up the shots it was measured from.</p>
+    </div>
+  </div>
+</section>
+
+<section id="different">
+  <div class="wrap">
+    <h2>Why FRAM is different</h2>
+    <div class="table-wrap">
+      <table class="compare">
+        <thead><tr><th scope="col"></th><th scope="col">AI video generators</th><th scope="col">Pro editing apps</th><th scope="col">Online courses</th><th scope="col" class="us">FRAM</th></tr></thead>
+        <tbody>
+          <tr><th scope="row">Plans what to film for every line</th><td data-label="AI video generators">No</td><td data-label="Pro editing apps">No</td><td data-label="Online courses">In general</td><td data-label="FRAM" class="us">Yes</td></tr>
+          <tr><th scope="row">Explains each choice</th><td data-label="AI video generators">No</td><td data-label="Pro editing apps">No</td><td data-label="Online courses">For example videos</td><td data-label="FRAM" class="us">For your script</td></tr>
+          <tr><th scope="row">Learns your own style</th><td data-label="AI video generators">No</td><td data-label="Pro editing apps">No</td><td data-label="Online courses">No</td><td data-label="FRAM" class="us">Yes</td></tr>
+          <tr><th scope="row">Runs on your computer</th><td data-label="AI video generators">Usually cloud</td><td data-label="Pro editing apps">Yes</td><td data-label="Online courses">n/a</td><td data-label="FRAM" class="us">Yes</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+</section>
+
+<section class="band" id="book">
+  <div class="wrap">
+    <h2>The shoot book</h2>
+    <p class="section-lead">Screenplay, shot list with pictures, and how to film each shot. PDF or Word.</p>
+    <div class="pages">
+      <figure><img src="assets/book/sugar-cover.jpg" alt="Shoot book cover with the AI-illustration note" loading="lazy"></figure>
+      <figure><img src="assets/book/sugar-screenplay.jpg" alt="Screenplay page: your words on the left, what to film on the right" loading="lazy"></figure>
+      <figure><img src="assets/book/sugar-shotlist.jpg" alt="Shot list page with pictures, timing, framing and how to film" loading="lazy"></figure>
+    </div>
+    <p><a class="btn btn-ghost" href="assets/book/sugar-sample.pdf" download>Download a sample (PDF)</a></p>
+  </div>
+</section>
+
+<section id="apply">
+  <div class="wrap narrow">
+    <h2>Get the free beta</h2>
+    <div class="beta-grid">
+      <div class="beta-card">
+        <h3>Who can join</h3>
+        <ul>
+          <li>You write your own scripts.</li>
+          <li>You have a channel on YouTube, Shorts, Reels or TikTok and have posted <b>1 to 9 videos</b>.</li>
+          <li>A Windows or Linux PC with an <b>NVIDIA graphics card (6 GB or more)</b> and room for a 25 GB
+            download.</li>
+          <li>50 spots. The questionnaire takes about 3 minutes and needs real answers.</li>
+        </ul>
+      </div>
+      <div class="beta-card">
+        <h3>Your projects</h3>
+        <ul>
+          <li>You start with <b>2 projects</b>.</li>
+          <li>A project is one script: its <b>title and story</b>. Making it again in another format or style
+            uses no new project. Changing the title or the story uses a new one.</li>
+        </ul>
+        <h3>One more project</h3>
+        <ul>
+          <li>Answer the <b>traction questionnaire</b> (the link is in your email, about 5 minutes) and we email
+            you a code for <b>1 more project</b>.</li>
+          <li>You need to have planned at least one video with FRAM, and to give real answers.</li>
+          <li>This works once: the beta has <b>3 projects in total</b>.</li>
+        </ul>
+      </div>
+    </div>
+    <ol class="steps">
+      <li>Answer the questionnaire below.</li>
+      <li>We email you the download link and your code.</li>
+      <li>Open FRAM and paste the code.</li>
+    </ol>
+    <button class="btn" id="open-apply" type="button">Start the questionnaire</button>
+    <form class="fram-form" id="apply-form" data-form="apply" hidden>
+      <p class="fine form-note">Your answers go to the FRAM team's Google Sheet; see the
+        <a href="privacy.html">privacy page</a>.</p>
+      <div class="hp" aria-hidden="true"><label>Leave this empty <input type="text" name="website" tabindex="-1" autocomplete="off"></label></div>
+      <div class="q"><label for="apply-q1">Your email</label>
+        <input id="apply-q1" type="email" name="Your email" maxlength="300" data-check="email" autocomplete="email" required>
+        <span class="q-err" role="alert"></span>
+      </div>
+      <div class="q"><label for="apply-q2">Your channel link</label><span class="q-help" id="apply-q2-h">YouTube, TikTok or Instagram profile</span>
+        <input id="apply-q2" type="url" name="Your channel link" maxlength="300" data-check="channel" placeholder="https://" required aria-describedby="apply-q2-h">
+        <span class="q-err" role="alert"></span>
+      </div>
+      <fieldset class="q" data-required="1"><legend>Where do you post?</legend>
+        <div class="choices">
+          <label><input type="checkbox" name="Where do you post?" value="YouTube (long videos)"> YouTube (long videos)</label>
+          <label><input type="checkbox" name="Where do you post?" value="YouTube Shorts"> YouTube Shorts</label>
+          <label><input type="checkbox" name="Where do you post?" value="Instagram Reels"> Instagram Reels</label>
+          <label><input type="checkbox" name="Where do you post?" value="TikTok"> TikTok</label>
+          <label><input type="checkbox" name="Where do you post?" value="Other"> Other</label>
+        </div>
+      </fieldset>
+      <fieldset class="q" data-required="1"><legend>How many videos have you posted so far?</legend>
+        <div class="choices">
+          <label><input type="radio" name="How many videos have you posted so far?" value="None yet" required> None yet</label>
+          <label><input type="radio" name="How many videos have you posted so far?" value="1–9" required> 1–9</label>
+          <label><input type="radio" name="How many videos have you posted so far?" value="10 or more" required> 10 or more</label>
+        </div>
+      </fieldset>
+      <div class="q"><label for="apply-q5">What are your videos about?</label><span class="q-help" id="apply-q5-h">e.g. cooking, study tips, local history</span>
+        <input id="apply-q5" type="text" name="What are your videos about?" maxlength="300" data-check="short" required aria-describedby="apply-q5-h">
+        <span class="q-err" role="alert"></span>
+      </div>
+      <div class="q"><label for="apply-q6">Which language do you make videos in?</label>
+        <input id="apply-q6" type="text" name="Which language do you make videos in?" maxlength="300" data-check="short" required>
+        <span class="q-err" role="alert"></span>
+      </div>
+      <fieldset class="q" data-required="1"><legend>What computer would you run FRAM on?</legend>
+        <div class="choices">
+          <label><input type="radio" name="What computer would you run FRAM on?" value="Windows PC with an NVIDIA graphics card" required> Windows PC with an NVIDIA graphics card</label>
+          <label><input type="radio" name="What computer would you run FRAM on?" value="Windows PC, no NVIDIA card or not sure" required> Windows PC, no NVIDIA card or not sure</label>
+          <label><input type="radio" name="What computer would you run FRAM on?" value="Mac" required> Mac</label>
+          <label><input type="radio" name="What computer would you run FRAM on?" value="Linux PC with an NVIDIA graphics card" required> Linux PC with an NVIDIA graphics card</label>
+          <label><input type="radio" name="What computer would you run FRAM on?" value="Other" required> Other</label>
+        </div>
+      </fieldset>
+      <div class="q" data-show-if="What computer would you run FRAM on?~NVIDIA" hidden><label for="apply-q8">Which graphics card? <span class="opt">optional</span></label><span class="q-help" id="apply-q8-h">e.g. RTX 3060 laptop, or “don’t know”</span>
+        <input id="apply-q8" type="text" name="Which graphics card?" maxlength="300" data-check="short" aria-describedby="apply-q8-h">
+        <span class="q-err" role="alert"></span>
+      </div>
+      <div class="q"><label for="apply-q9">Think of your last video. What took the longest between finished script and published video?</label>
+        <textarea id="apply-q9" name="Think of your last video. What took the longest between finished script and published video?" rows="3" maxlength="2000" data-check="long" required></textarea>
+        <span class="q-err" role="alert"></span>
+      </div>
+      <fieldset class="q" data-required="1"><legend>How do you plan your shots today?</legend>
+        <div class="choices">
+          <label><input type="radio" name="How do you plan your shots today?" value="I don&#x27;t plan them" required> I don&#x27;t plan them</label>
+          <label><input type="radio" name="How do you plan your shots today?" value="In my head" required> In my head</label>
+          <label><input type="radio" name="How do you plan your shots today?" value="A written list" required> A written list</label>
+          <label><input type="radio" name="How do you plan your shots today?" value="A storyboard or sketches" required> A storyboard or sketches</label>
+          <label><input type="radio" name="How do you plan your shots today?" value="Other" required> Other</label>
+        </div>
+      </fieldset>
+      <fieldset class="q" data-required="1"><legend>Have you ever come home short of footage, or had to re-film a video?</legend>
+        <div class="choices">
+          <label><input type="radio" name="Have you ever come home short of footage, or had to re-film a video?" value="Never" required> Never</label>
+          <label><input type="radio" name="Have you ever come home short of footage, or had to re-film a video?" value="Sometimes" required> Sometimes</label>
+          <label><input type="radio" name="Have you ever come home short of footage, or had to re-film a video?" value="Often" required> Often</label>
+        </div>
+      </fieldset>
+      <fieldset class="q" data-required="1"><legend>What have you tried to get better at making videos?</legend>
+        <div class="choices">
+          <label><input type="checkbox" name="What have you tried to get better at making videos?" value="Paid courses"> Paid courses</label>
+          <label><input type="checkbox" name="What have you tried to get better at making videos?" value="Free YouTube tutorials"> Free YouTube tutorials</label>
+          <label><input type="checkbox" name="What have you tried to get better at making videos?" value="AI video generators"> AI video generators</label>
+          <label><input type="checkbox" name="What have you tried to get better at making videos?" value="Templates"> Templates</label>
+          <label><input type="checkbox" name="What have you tried to get better at making videos?" value="Editing apps"> Editing apps</label>
+          <label><input type="checkbox" name="What have you tried to get better at making videos?" value="Nothing yet"> Nothing yet</label>
+          <label><input type="checkbox" name="What have you tried to get better at making videos?" value="Other"> Other</label>
+        </div>
+      </fieldset>
+      <div class="q"><label for="apply-q13">What&#x27;s the hardest part of making videos for you right now?</label>
+        <textarea id="apply-q13" name="What&#x27;s the hardest part of making videos for you right now?" rows="3" maxlength="2000" data-check="long" required></textarea>
+        <span class="q-err" role="alert"></span>
+      </div>
+      <div class="q"><label class="consent"><input type="checkbox" name="Consent" value="yes" required> <span>I agree to the <a href="terms.html">FRAM beta terms of use</a>. You may email me about the beta and use my answers as described in the <a href="privacy.html">privacy policy</a>.</span></label><input type="hidden" id="terms-version" name="Terms version" value="2026-12-23"></div>
+      <div class="form-actions"><button class="btn" type="submit" disabled>Send and get FRAM</button>
+        <span class="fine send-hint">Answer every question with a real answer to send.</span></div>
+      <p class="form-msg" role="status" hidden></p>
+    </form>
+  </div>
+</section>
+
+<section class="band" id="faq">
+  <div class="wrap narrow">
+    <h2>Questions</h2>
+    <details><summary>Does FRAM write my script?</summary><p>No. It starts only from your complete script and
+      keeps your words exactly. It plans how to film them.</p></details>
+    <details><summary>Why is there a watermark on every frame?</summary><p>The pictures are AI illustrations,
+      not footage, so every frame is marked. The mark can’t be turned off.</p></details>
+    <details><summary>Does it need the internet?</summary><p>Only for the one-time download. After that, your
+      scripts and videos stay on your computer.</p></details>
+    <details><summary>Which platforms and languages?</summary><p>YouTube, Shorts, Reels and TikTok. The sample
+      voice speaks English, Spanish, French, Hindi, Italian and Portuguese (English works best).</p></details>
+  </div>
+</section>
+</main>
+
+<footer class="foot">
+  <div class="wrap foot-row">
+    <span>© 2026 FRAM</span>
+    <span class="foot-links"> <a href="privacy.html">Privacy</a> <a href="terms.html">Terms</a> <a href="licenses.html">Licences</a></span>
+  </div>
+</footer>
+</body>
+</html>
