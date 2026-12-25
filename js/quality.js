@@ -1,6 +1,5 @@
-// FRAM beta questionnaires: is an answer a real answer? Shared word for word by the website
-// (fram-site/js/quality.js, copied by tools/site/build_site_assets.py quality) and the Google
-// Sheet script (this file, pasted next to Code.gs), so the site's check cannot be skipped.
+// FRAM beta questionnaires: is an answer a real answer? The website and the questionnaire's
+// Google Sheet run this same check, so it cannot be skipped.
 //
 // framAnswerProblem(value, kind) -> "" when the answer is fine, else a plain sentence.
 // kind: "short" (a few words), "long" (a sentence), "email", "channel" (a channel link),

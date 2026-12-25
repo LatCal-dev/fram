@@ -1,6 +1,6 @@
-// "FRAM learns your style": a Creative Commons video, measured by a real FRAM run, in the
-// same keyframe interface as the sample videos (scrub.js), plus how the style library
-// moved. Each before -> after line lights up the shots it was measured from.
+// "FRAM learns your style": a Creative Commons video broken down shot by shot, in the same
+// player as the sample videos (scrub.js), with the style changes it led to. Each
+// before -> after line lights up the shots it came from.
 // Data: assets/demo/dissect.json. The block stays hidden until that file loads.
 (function () {
   "use strict";

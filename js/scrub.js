@@ -1,8 +1,8 @@
 // "Pause anywhere. Ask why." One widget, two uses:
 //  * FRAM sample videos (#scrub): a recorded FRAM plan with its reasons for every shot;
-//  * a video you admire (#ref, see dissect.js): FRAM's measurement of every shot.
+//  * a video you admire (#ref, see dissect.js): FRAM's breakdown of every shot.
 // Same player, same timeline lanes, same card. Data comes from assets/demo/<name>.json,
-// outputs of real FRAM runs; no model runs on this page.
+// saved from real FRAM runs; nothing is generated on this page.
 (function () {
   "use strict";
 
