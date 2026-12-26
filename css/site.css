@@ -253,6 +253,13 @@ details p { color: var(--muted); margin: 10px 0 0; }
 .legal h2 { margin-top: 2rem; }
 .legal ol, .legal ul { padding-left: 1.3rem; }
 .legal li { margin: .25rem 0; }
+
+/* download page */
+.download h2 { margin-top: 2.2rem; }
+.download .beta-card .btn { margin-top: 4px; }
+.steps { padding-left: 1.3rem; }
+.steps li { margin: 0 0 1.6rem; }
+.steps img { display: block; max-width: 100%; height: auto; margin-top: 10px; border: 1px solid var(--line); border-radius: var(--radius); }
 .legal code { font-size: .8rem; word-break: break-all; }
 .legal table.lic { width: 100%; border-collapse: collapse; margin: .8rem 0 1rem; font-size: .95rem; }
 .legal table.lic th, .legal table.lic td { text-align: left; vertical-align: top; padding: .5rem .6rem .5rem 0; border-bottom: 1px solid var(--line); }

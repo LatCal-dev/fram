@@ -1,5 +1,5 @@
 // FRAM questionnaires: answers go to the FRAM beta Google Sheet (FRAM_CONFIG.formEndpoint),
-// which emails the download link and project codes. Nothing is sent until "Send" is pressed,
+// which emails the download link and project keys. Nothing is sent until "Send" is pressed,
 // and "Send" stays off until every required answer is a real answer (js/quality.js, the same
 // check the Sheet runs again).
 (function () {
@@ -9,10 +9,10 @@
 
   var MESSAGES = {
     apply: {
-      invited: "Check your email: we sent your download link and your code for 2 projects. " +
+      invited: "Check your email: we sent your download link and your key for 2 projects. " +
                "Nothing after 10 minutes? Look in your spam folder.",
-      resent: "You already answered with this email, so we sent your download link and code again.",
-      waiting: "Thank you! Your beta spot is saved. We will email you the download link and your code soon.",
+      resent: "You already answered with this email, so we sent your download link and key again.",
+      waiting: "Thank you! Your beta spot is saved. We will email you the download link and your key soon.",
       waitlist: "Thank you! This beta is for creators who have posted 1 to 9 videos. We will email you " +
                 "when FRAM opens to more creators.",
       full: "Thank you! All 50 beta spots are taken, so you are on the waitlist. We will email you when a spot opens.",
@@ -20,7 +20,7 @@
                          "on the waitlist. We will email you when FRAM runs on your computer."
     },
     traction: {
-      unlocked: "Thank you! We emailed you a code for your third and last beta project. Paste it into FRAM.",
+      unlocked: "Thank you! We emailed you a key for your third and last beta project. Paste it into FRAM.",
       recorded: "Thank you, your answers are saved. You already have all 3 projects of the beta.",
       not_used: "Thank you, your answers are saved. Plan your first video with FRAM, then answer again to unlock one more project."
     }
